@@ -301,6 +301,7 @@ export const products: Product[] = [
       "A complete HR management platform covering attendance with geolocation, leave workflows, payroll automation, salary slips, travel expenses, and multi-company administration — on mobile.",
     accent: "from-[#274690] to-[#4F7FFF]",
     screenshots: [
+      "/products/stafftrack-hrms/0.png",
       "/products/stafftrack-hrms/1.png",
       "/products/stafftrack-hrms/2.png",
       "/products/stafftrack-hrms/3.png",
@@ -328,9 +329,14 @@ export const products: Product[] = [
       "Glampower is a complete salon management app built for Glampower Salon & Spa. It helps salon owners and staff manage everything from client records to billing, bookings, staff, expenses, and business reports — all from a phone or tablet.",
     accent: "from-[#7C3AED] to-[#4F7FFF]",
     screenshots: [
-      "/products/parlour-management-system/1.png",
-      "/products/parlour-management-system/2.png",
-      "/products/parlour-management-system/3.png",
+      "/products/parlour-management-system/1.jpeg",
+      "/products/parlour-management-system/2.jpeg",
+      "/products/parlour-management-system/3.jpeg",
+      "/products/parlour-management-system/4.jpeg",
+      "/products/parlour-management-system/5.jpeg",
+      "/products/parlour-management-system/6.jpeg",
+      "/products/parlour-management-system/7.jpeg",
+      "/products/parlour-management-system/8.jpeg",
     ],
     features: [
       "Smart Client Alerts",
@@ -660,7 +666,7 @@ export const siteConfig = {
   social: {
     linkedin: "https://linkedin.com/company/spereon",
     twitter: "https://twitter.com/spereoncodes",
-    github: "https://github.com/spereon",
-    instagram: "https://instagram.com/spereon.codes",
+    instagram: "https://www.instagram.com/spereon.codes?igsh=MWR2cDY2eDN4dGs4dw%3D%3D&utm_source=qr",
+    facebook: "https://www.facebook.com/share/1DH8tGCVhb/?mibextid=wwXIfr",
   },
 };
